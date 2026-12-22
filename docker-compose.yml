@@ -1,0 +1,16 @@
+services:
+  zhiyu:
+    build: .
+    container_name: zhiyu-service
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      DATA_DIR: /app/data
+    volumes:
+      - zhiyu_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  zhiyu_data:

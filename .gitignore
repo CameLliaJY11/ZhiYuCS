@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Environment and local data
+.env
+backend/.env
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/*.bak
+data/tenants/
+data/.jwt_secret
+data/auth.db
+data/auth.db-shm
+data/auth.db-wal
+
+# Node
+frontend/node_modules/
+frontend/.vite/
+npm-debug.log*
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local scratch
+screenshots/_page.html
+*.log
+tmp/
